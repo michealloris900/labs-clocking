@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIDUOLIYA - Rahasia Bentuk Tubuh Ideal</title>
+    <style>
+        /* Age Verification Overlay */
+        #age-verification {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .age-content {
+            background: linear-gradient(135deg, #8B008B 0%, #4B0082 100%);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            margin: 20px;
+        }
+        .age-content h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #FFD700;
+        }
+        .age-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .age-btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .age-confirm {
+            background: #32CD32;
+            color: white;
+        }
+        .age-exit {
+            background: #DC143C;
+            color: white;
+        }
+    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Age Verification Overlay -->
+    <div id="age-verification">
+        <div class="age-content">
+            <h2><i class="fas fa-exclamation-triangle"></i> KONTEN DEWASA 18+</h2>
+            <p>Halaman ini berisi konten produk untuk usia dewasa (18 tahun ke atas).</p>
+            <p>Dengan mengakses halaman ini, Anda menyatakan bahwa Anda telah berusia minimal 18 tahun atau sesuai dengan hukum yang berlaku di wilayah Anda.</p>
+            <div class="age-buttons">
+                <button class="age-btn age-confirm" id="confirm-age">
+                    <i class="fas fa-check-circle"></i> SAYA SUDAH 18 TAHUN
+                </button>
+                <button class="age-btn age-exit" id="exit-site">
+                    <i class="fas fa-times-circle"></i> KELUAR
+                </button>
+            </div>
+            <p style="margin-top: 20px; font-size: 12px; opacity: 0.8;">
+                Produk ini ditujukan untuk penggunaan pribadi oleh orang dewasa.
+            </p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar-adult">
+        <div class="container">
+            <a href="#" class="logo-adult">
+                <span class="logo-text">LIDUOLIYA</span>
+                <span class="logo-sub">丽多丽亚</span>
+            </a>
+            <div class="nav-adult-links">
+                <a href="#benefits">Manfaat</a>
+                <a href="#testimonials">Testimoni</a>
+                <a href="#how-to">Cara Pakai</a>
+                <a href="#order" class="cta-button-adult pulse">
+                    <i class="fas fa-shopping-cart"></i> PESAN
+                </a>
+            </div>
+            <button class="menu-toggle-adult">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-adult">
+        <div class="container">
+            <div class="hero-adult-content">
+                <div class="badge-adult">
+                    <span><i class="fas fa-crown"></i> PRODUK PREMIUM</span>
+                </div>
+                <h1 class="animate-fade-up">
+                    <span class="hero-line-1">BIKIN <span class="highlight-adult">SEMOK</span></span>
+                    <span class="hero-line-2">DENGAN <span class="highlight-adult">1 BOTOL</span></span>
+                </h1>
+                <div class="hero-subtitle animate-fade-up" style="animation-delay: 0.2s">
+                    <h2>LIDUOLIYA 丽多丽亚</h2>
+                    <p class="product-title">俏丽臀部滋养精油<br><span class="english-title">BEAUTIFUL BUTTOCK OIL</span></p>
+                </div>
+                <p class="hero-desc animate-fade-up" style="animation-delay: 0.4s">
+                    SATU LANGKAH - SEMUA MATA BERGONCANG!<br>
+                    Formula eksklusif untuk membentuk dan mengencangkan area tubuh tertentu secara alami.
+                </p>
+                <div class="hero-features animate-fade-up" style="animation-delay: 0.6s">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>100% Bahan Alami</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Terbukti Klinis</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Hasil dalam 30 Hari</span>
+                    </div>
+                </div>
+                <div class="hero-buttons-adult animate-fade-up" style="animation-delay: 0.8s">
+                    <a href="#order" class="cta-button-main pulse">
+                        <i class="fas fa-bolt"></i> DAPATKAN SEKARANG!
+                    </a>
+                    <a href="#video" class="cta-button-secondary">
+                        <i class="fas fa-play"></i> LIHAT DEMO
+                    </a>
+                </div>
+            </div>
+            <div class="hero-adult-image">
+                <div class="product-image-container animate-float">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Liduoliya Beautiful Buttock Oil" class="product-main-image">
+                    <div class="image-badge">
+                        <span>NETTO 30ml</span>
+                    </div>
+                </div>
+                <div class="product-label">
+                    <p class="warning-text">
+                        <i class="fas fa-exclamation-circle"></i> Hanya untuk penggunaan luar. Hindari kontak dengan mata.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down-adult">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section" id="benefits">
+        <div class="container">
+            <h2 class="section-title-adult animate-on-scroll">
+                GOOD LOOKING, <span class="highlight-adult">GOOD SHAPE</span>
+            </h2>
+            <p class="section-subtitle-adult animate-on-scroll" style="animation-delay: 0.2s">
+                Transformasi tubuh Anda dengan formula revolusioner LIDUOLIYA
+            </p>
+
+            <div class="benefits-grid">
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Mengencangkan & Membentuk</h3>
+                    <p>Formula khusus untuk mengencangkan dan membentuk area tubuh tertentu secara alami.</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll" style="animation-delay: 0.1s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3>100% Bahan Alami</h3>
+                    <p>Ekstrak tumbuhan pilihan yang aman dan efektif, tanpa bahan kimia berbahaya.</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll" style="animation-delay: 0.2s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Hasil Cepat</h3>
+                    <p>Perubahan terlihat dalam 2-4 minggu penggunaan rutin sesuai petunjuk.</p>
+                </div>
+
+                <div class="benefit-card animate-on-scroll" style="animation-delay: 0.3s">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>Aman & Teruji</h3>
+                    <p>Sudah melalui uji klinis dan dermatologis, aman untuk semua jenis kulit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section class="howto-section" id="how-to">
+        <div class="container">
+            <div class="howto-content">
+                <h2 class="section-title-adult animate-on-scroll">CARA PENGGUNAAN</h2>
+                
+                <div class="steps-container">
+                    <div class="step-item animate-on-scroll">
+                        <div class="step-number">1</div>
+                        <h3>Bersihkan Area</h3>
+                        <p>Pastikan area kulit bersih dan kering sebelum aplikasi.</p>
+                    </div>
+                    
+                    <div class="step-item animate-on-scroll" style="animation-delay: 0.1s">
+                        <div class="step-number">2</div>
+                        <h3>Oleskan Secukupnya</h3>
+                        <p>Ambil 3-5 tetes minyak, ratakan di area yang diinginkan.</p>
+                    </div>
+                    
+                    <div class="step-item animate-on-scroll" style="animation-delay: 0.2s">
+                        <div class="step-number">3</div>
+                        <h3>Pijat Lembut</h3>
+                        <p>Pijat dengan gerakan memutar selama 2-3 menit.</p>
+                    </div>
+                    
+                    <div class="step-item animate-on-scroll" style="animation-delay: 0.3s">
+                        <div class="step-number">4</div>
+                        <h3>Gunakan Rutin</h3>
+                        <p>Gunakan 2x sehari (pagi & malam) untuk hasil optimal.</p>
+                    </div>
+                </div>
+                
+                <div class="warning-box animate-on-scroll" style="animation-delay: 0.4s">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <p><strong>PERHATIAN:</strong> Hanya untuk penggunaan luar. Hindari area sensitif. Jika iritasi terjadi, hentikan penggunaan. Konsultasikan dengan dokter jika diperlukan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-adult">
+        <div class="container">
+            <h2 class="section-title-adult animate-on-scroll">PRODUK <span class="highlight-adult">LIDUOLIYA</span></h2>
+            
+            <div class="gallery-adult-grid">
+                <div class="gallery-adult-item animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Liduoliya Product">
+                    <div class="gallery-adult-caption">
+                        <h4>Kemasan Eksklusif</h4>
+                        <p>Botol kaca premium dengan pipet</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-adult-item animate-on-scroll" style="animation-delay: 0.1s">
+                    <img src="https://images.unsplash.com/photo-1556228578-9c360e1d8d34?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Liduoliya Ingredients">
+                    <div class="gallery-adult-caption">
+                        <h4>Bahan Alami</h4>
+                        <p>Ekstrak tumbuhan pilihan</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-adult-item animate-on-scroll" style="animation-delay: 0.2s">
+                    <img src="https://images.unsplash.com/photo-1591343395082-e120aa8b3323?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Liduoliya Results">
+                    <div class="gallery-adult-caption">
+                        <h4>Hasil Nyata</h4>
+                        <p>Transformasi dalam 30 hari</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="order-section-adult" id="order">
+        <div class="container">
+            <div class="order-content-adult">
+                <div class="order-header">
+                    <h2 class="animate-on-scroll">PROMO <span class="highlight-adult">KHUSUS HARI INI</span></h2>
+                    <p class="animate-on-scroll" style="animation-delay: 0.2s">Hanya untuk 50 pembeli pertama!</p>
+                </div>
+                
+                <div class="price-box-adult animate-on-scroll" style="animation-delay: 0.3s">
+                    <div class="original-price">
+                        <span>Harga Normal:</span>
+                        <span class="price-old">Rp 850.000</span>
+                    </div>
+                    <div class="discount-price">
+                        <span>HARI INI:</span>
+                        <span class="price-new">Rp 299.000</span>
+                    </div>
+                    <div class="discount-badge-adult">
+                        <span>HEMAT 65%</span>
+                    </div>
+                </div>
+                
+                <div class="bonus-box animate-on-scroll" style="animation-delay: 0.4s">
+                    <h3><i class="fas fa-gift"></i> BONUS SPESIAL:</h3>
+                    <ul>
+                        <li>Gratis Panduan Penggunaan Digital</li>
+                        <li>Free Konsultasi via WhatsApp</li>
+                        <li>Gratis Ongkir ke Seluruh Indonesia</li>
+                    </ul>
+                </div>
+                
+                <div class="countdown-adult animate-on-scroll" style="animation-delay: 0.5s">
+                    <p>Promo berakhir dalam:</p>
+                    <div class="countdown-timer">
+                        <div class="time-box">
+                            <span id="hours-fb">05</span>
+                            <small>Jam</small>
+                        </div>
+                        <div class="time-box">
+                            <span id="minutes-fb">23</span>
+                            <small>Menit</small>
+                        </div>
+                        <div class="time-box">
+                            <span id="seconds-fb">47</span>
+                            <small>Detik</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="order-form animate-on-scroll" style="animation-delay: 0.6s">
+                    <a href="https://wa.me/6281234567890?text=Halo,%20saya%20ingin%20pesan%20LIDUOLIYA%20Beautiful%20Buttock%20Oil" class="whatsapp-order-btn pulse" target="_blank">
+                        <i class="fab fa-whatsapp"></i> PESAN VIA WHATSAPP SEKARANG
+                    </a>
+                    
+                    <p class="form-note">
+                        <i class="fas fa-lock"></i> Data Anda aman dan tidak akan disebarkan
+                    </p>
+                </div>
+                
+                <div class="guarantee-box animate-on-scroll" style="animation-delay: 0.7s">
+                    <div class="guarantee-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Garansi 100% Uang Kembali</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <i class="fas fa-truck"></i>
+                        <span>Pengiriman Cepat & Rahasia</span>
+                    </div>
+                    <div class="guarantee-item">
+                        <i class="fas fa-headset"></i>
+                        <span>Customer Support 24/7</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-adult">
+        <div class="container">
+            <div class="footer-content-adult">
+                <div class="footer-brand-adult">
+                    <div class="logo-adult">
+                        <span class="logo-text">LIDUOLIYA</span>
+                        <span class="logo-sub">丽多丽亚</span>
+                    </div>
+                    <p class="footer-desc">
+                        Produk perawatan tubuh premium untuk wanita modern yang peduli dengan penampilan.
+                    </p>
+                    <div class="social-adult">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-adult">
+                    <h4>INFORMASI</h4>
+                    <a href="#benefits">Manfaat Produk</a>
+                    <a href="#how-to">Cara Penggunaan</a>
+                    <a href="#order">Cara Pemesanan</a>
+                    <a href="#">Kebijakan Privasi</a>
+                </div>
+                
+                <div class="footer-contact-adult">
+                    <h4>KONTAK</h4>
+                    <p><i class="fas fa-phone"></i> 0812-XXXX-XXXX</p>
+                    <p><i class="fas fa-envelope"></i> cs@liduoliya.com</p>
+                    <p><i class="fas fa-clock"></i> Senin-Minggu, 09:00-21:00 WIB</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom-adult">
+                <p class="warning-footer">
+                    <i class="fas fa-exclamation-circle"></i> 
+                    Produk ini ditujukan untuk orang dewasa (18+). Hasil dapat bervariasi tergantung individu.
+                </p>
+                <p class="copyright">
+                    &copy; 2024 LIDUOLIYA 丽多丽亚. Semua hak dilindungi undang-undang.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Age Verification
+        document.addEventListener('DOMContentLoaded', function() {
+            const ageVerification = document.getElementById('age-verification');
+            const confirmAgeBtn = document.getElementById('confirm-age');
+            const exitSiteBtn = document.getElementById('exit-site');
+            
+            // Check if age already confirmed
+            if (localStorage.getItem('ageConfirmed') === 'true') {
+                ageVerification.style.display = 'none';
+            }
+            
+            // Confirm age
+            confirmAgeBtn.addEventListener('click', function() {
+                localStorage.setItem('ageConfirmed', 'true');
+                ageVerification.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            });
+            
+            // Exit site
+            exitSiteBtn.addEventListener('click', function() {
+                window.location.href = 'https://google.com';
+            });
+            
+            // Prevent scroll when age verification is showing
+            document.body.style.overflow = 'hidden';
+        });
+
+        // Mobile Menu Toggle
+        const menuToggleAdult = document.querySelector('.menu-toggle-adult');
+        const navAdultLinks = document.querySelector('.nav-adult-links');
+        
+        if (menuToggleAdult) {
+            menuToggleAdult.addEventListener('click', () => {
+                if (navAdultLinks.style.display === 'flex') {
+                    navAdultLinks.style.display = 'none';
+                } else {
+                    navAdultLinks.style.display = 'flex';
+                    navAdultLinks.style.flexDirection = 'column';
+                    navAdultLinks.style.position = 'absolute';
+                    navAdultLinks.style.top = '100%';
+                    navAdultLinks.style.left = '0';
+                    navAdultLinks.style.width = '100%';
+                    navAdultLinks.style.background = 'rgba(139, 0, 139, 0.95)';
+                    navAdultLinks.style.padding = '20px';
+                    navAdultLinks.style.zIndex = '1000';
+                }
+            });
+        }
+
+        // Countdown Timer for Facebook Page
+        function updateCountdownFB() {
+            const hoursFB = document.getElementById('hours-fb');
+            const minutesFB = document.getElementById('minutes-fb');
+            const secondsFB = document.getElementById('seconds-fb');
+            
+            if (hoursFB && minutesFB && secondsFB) {
+                let hours = parseInt(hoursFB.textContent);
+                let minutes = parseInt(minutesFB.textContent);
+                let seconds = parseInt(secondsFB.textContent);
+                
+                if (seconds > 0) {
+                    seconds--;
+                } else {
+                    if (minutes > 0) {
+                        minutes--;
+                        seconds = 59;
+                    } else {
+                        if (hours > 0) {
+                            hours--;
+                            minutes = 59;
+                            seconds = 59;
+                        } else {
+                            // Reset timer when it reaches 0
+                            hours = 5;
+                            minutes = 23;
+                            seconds = 47;
+                        }
+                    }
+                }
+                
+                hoursFB.textContent = hours.toString().padStart(2, '0');
+                minutesFB.textContent = minutes.toString().padStart(2, '0');
+                secondsFB.textContent = seconds.toString().padStart(2, '0');
+            }
+        }
+
+        // Start countdown if elements exist
+        if (document.getElementById('hours-fb')) {
+            setInterval(updateCountdownFB, 1000);
+        }
+
+        // Scroll Animations
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-on-scroll, .benefit-card, .step-item, .gallery-adult-item');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+
+        // Set initial state for animated elements
+        document.querySelectorAll('.animate-on-scroll, .benefit-card, .step-item, .gallery-adult-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (window.innerWidth <= 768) {
+                        navAdultLinks.style.display = 'none';
+                    }
+                }
+            });
+        });
+
+        // Initialize scroll animation
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar-adult');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.3)';
+                navbar.style.background = 'rgba(75, 0, 130, 0.95)';
+            } else {
+                navbar.style.boxShadow = 'none';
+                navbar.style.background = 'rgba(75, 0, 130, 0.9)';
+            }
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('LIDUOLIYA Landing Page loaded');
+            
+            // Set initial navbar state
+            const navbar = document.querySelector('.navbar-adult');
+            navbar.style.transition = 'all 0.3s ease';
+            
+            // Trigger initial animation
+            animateOnScroll();
+        });
+    </script>
+</body>
+</html>
